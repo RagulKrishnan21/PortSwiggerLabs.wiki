@@ -57,6 +57,15 @@
 
 # Access control vulnerabilities
 
+![image](https://github.com/RagulKrishnan21/PortSwiggerLabs/assets/140303514/43395389-1ffc-4396-b9b5-13e9538e048f)
+
+![image](https://github.com/RagulKrishnan21/PortSwiggerLabs/assets/140303514/c9877bf0-707a-46aa-9751-6f6d2854512b)
+
+![image](https://github.com/RagulKrishnan21/PortSwiggerLabs/assets/140303514/6b7f30fe-7053-44fd-abfe-f06e45423f05)
+
+# File upload vulnerabilities
+
+![image](https://github.com/RagulKrishnan21/PortSwiggerLabs/assets/140303514/c4cc366d-54e1-4e3e-8f93-e78dcb6539fd)
 
 
 
